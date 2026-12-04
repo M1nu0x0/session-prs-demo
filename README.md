@@ -8,4 +8,4 @@ Sample repository for the Session PRs plugin screenshots. The pull requests and 
 npm test
 ```
 
-Tables are paginated with the size set in `config.json`, so that a large reprot stays readable.
+Tables are paginated with the size set in `config.json`, so that a large report stays readable.
